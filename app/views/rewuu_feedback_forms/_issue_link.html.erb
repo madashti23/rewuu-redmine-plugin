@@ -1,0 +1,8 @@
+<% feedback_url = Setting.plugin_rewuu_feedback_forms['feedback_url'].presence || 'https://rewuu.com' %>
+<div class="rewuu-feedback-forms box">
+  <h3><%= l(:label_rewuu_feedback_forms) %></h3>
+  <p>
+    <%= link_to l(:label_rewuu_feedback_forms), feedback_url, target: '_blank', rel: 'noopener' %>
+  </p>
+  <p class="description"><%= l(:text_rewuu_feedback_forms_hint) %></p>
+</div>

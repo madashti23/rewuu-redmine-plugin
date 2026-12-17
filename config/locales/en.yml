@@ -1,0 +1,5 @@
+en:
+  label_rewuu_feedback_forms: "Rewuu Feedback Forms"
+  label_rewuu_feedback_url: "Feedback link"
+  text_rewuu_feedback_forms_hint: "Open your Rewuu feedback page to share it with a customer."
+  text_rewuu_feedback_url_info: "The link opened from the issue sidebar. Default: https://rewuu.com"
